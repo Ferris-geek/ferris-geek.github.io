@@ -1,0 +1,49 @@
+{
+  "author_id": "2XFA6oYAAAAJ",
+  "papers": {
+    "omnieffects": {
+      "title": "Omni-Effects: Unified and Spatially-Controllable Visual Effects Generation",
+      "citation_id": null
+    },
+    "pid": {
+      "title": "PID: Physics-Informed Diffusion Model for Infrared Image Generation",
+      "citation_id": null
+    },
+    "emag2": {
+      "title": "Recovering Missing Regions of Earth Magnetic Anomaly Grid data (EMAG2) Using RePaint based on Diffusion Model",
+      "citation_id": null
+    },
+    "sea": {
+      "title": "SEA: Hierarchically Searching Efficient Adapters for Pre-trained Models",
+      "citation_id": null
+    },
+    "disassembling": {
+      "title": "Disassembling Convolutional Segmentation Network",
+      "citation_id": null
+    },
+    "corenet": {
+      "title": "CORENet: Cross-Modal 4D Radar Denoising Network with LiDAR Supervision for Autonomous Driving",
+      "citation_id": null
+    },
+    "miga": {
+      "title": "Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos",
+      "citation_id": null
+    },
+    "s2": {
+      "title": "Stochastic Self-Guidance for Training-Free Enhancement of Diffusion Models",
+      "citation_id": null
+    },
+    "imagerysearch": {
+      "title": "ImagerySearch: Adaptive Test-Time Search for Video Generation Beyond Semantic Dependency Constraints",
+      "citation_id": null
+    },
+    "orad3d": {
+      "title": "Advancing Off-Road Autonomous Driving: The Large-Scale ORAD-3D Dataset and Comprehensive Benchmarks",
+      "citation_id": null
+    },
+    "univ": {
+      "title": "UNIV: Unified Foundation Model for Infrared and Visible Modalities",
+      "citation_id": null
+    }
+  }
+}
