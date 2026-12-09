@@ -1,21 +1,21 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-09T03:05:56+00:00",
   "metrics": {
-    "citations": null,
-    "h_index": null,
-    "i10_index": null
+    "citations": 203,
+    "h_index": 6,
+    "i10_index": 5
   },
   "papers": {
-    "omnieffects": null,
-    "pid": null,
-    "emag2": null,
-    "sea": null,
-    "disassembling": null,
-    "corenet": null,
-    "miga": null,
-    "s2": null,
-    "imagerysearch": null,
-    "orad3d": null,
-    "univ": null
+    "omnieffects": 33,
+    "pid": 76,
+    "emag2": 1,
+    "sea": 1,
+    "disassembling": 9,
+    "corenet": 6,
+    "miga": 3,
+    "s2": 47,
+    "imagerysearch": 12,
+    "orad3d": 13,
+    "univ": 2
   }
 }
