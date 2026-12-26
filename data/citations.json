@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T09:09:21+00:00",
+  "updated_at": "2026-12-26T08:46:07+00:00",
   "metrics": {
-    "citations": 214,
+    "citations": 215,
     "h_index": 6,
     "i10_index": 5
   },
@@ -15,7 +15,7 @@
     "miga": 3,
     "s2": 47,
     "imagerysearch": 12,
-    "orad3d": 16,
+    "orad3d": 17,
     "univ": 2
   }
 }
