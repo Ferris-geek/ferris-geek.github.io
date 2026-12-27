@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T08:46:07+00:00",
+  "updated_at": "2026-12-27T08:57:52+00:00",
   "metrics": {
-    "citations": 215,
-    "h_index": 6,
+    "citations": 217,
+    "h_index": 7,
     "i10_index": 5
   },
   "papers": {
@@ -11,10 +11,10 @@
     "emag2": 1,
     "sea": 1,
     "disassembling": 9,
-    "corenet": 6,
+    "corenet": 7,
     "miga": 3,
     "s2": 47,
-    "imagerysearch": 12,
+    "imagerysearch": 13,
     "orad3d": 17,
     "univ": 2
   }
