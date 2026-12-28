@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T08:57:52+00:00",
+  "updated_at": "2026-12-28T09:55:45+00:00",
   "metrics": {
-    "citations": 217,
+    "citations": 218,
     "h_index": 7,
     "i10_index": 5
   },
   "papers": {
     "omnieffects": 37,
-    "pid": 80,
+    "pid": 81,
     "emag2": 1,
     "sea": 1,
     "disassembling": 9,
