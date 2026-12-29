@@ -102,6 +102,11 @@ h2 {
   font-weight: 700;
 }
 
+.paper-summary {
+  color: #555;
+  font-style: italic;
+}
+
 .name {
   padding-top: 20px;
   margin: 0;
